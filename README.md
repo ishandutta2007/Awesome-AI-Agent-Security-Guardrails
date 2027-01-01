@@ -4,7 +4,7 @@
 
 # Awesome AI Agent Security & Guardrails
 
-## Top AI Agent Security, LLM Guardrails & Sandboxing Ecosystem
+## 🛡️ Top AI Agent Security, LLM Guardrails & Sandboxing Ecosystem
 
 **Curated List of SaaS Platforms & Open-Source GitHub Projects**  
 *Focused on AI Agent Runtime Protection, Prompt Injection Defense, MCP Server Security, Tool-Call Governance & MicroVM Sandboxing*  
@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI security and guardrails market is estimated at **$1.5B–$2.5B+ in 2026–2027** and is expanding rapidly alongside enterprise adoption of autonomous agents and MCP workflows. The sector is **moderately fragmented**, with a wave of specialized startups (Lakera, HiddenLayer, Arthur, Patronus AI) competing alongside major cybersecurity incumbents (Palo Alto Networks, F5, JFrog) that are actively consolidating the space through acquisitions.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global AI security and guardrails market is estimated at **$1.5B–$2.5B+ in
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** [![GitHub stars](https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=social&color=white)](https://github.com/opensandbox-group/OpenSandbox/stargazers)  
   Extensible, Kubernetes-ready sandbox runtime and MCP server for isolating AI agent code execution, file operations, and shell commands.
@@ -120,7 +120,7 @@ The global AI security and guardrails market is estimated at **$1.5B–$2.5B+ in
 
 
 
-### Additional Strong Open-Source Options
+### 🧩 Additional Strong Open-Source Options
 
 
 
@@ -140,7 +140,7 @@ The global AI security and guardrails market is estimated at **$1.5B–$2.5B+ in
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -158,7 +158,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
