@@ -42,16 +42,16 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-| Product | Description | Pricing | Free Tier Limit |
-| :--- | :--- | :--- | :--- |
-| **[JFrog Agent Guard](https://jfrog.com/ai-security/)** | Enterprise AI supply chain and runtime governance solution enforcing approved MCP servers, agent skills, and plugins across coding agents. | `$50/mo` (Pro) | `2 GB storage, 10 GB transfer/mo` |
-| **[Lakera Guard](https://lakera.ai)** | Real-time AI security firewall protecting LLM applications and autonomous agents against prompt injections, jailbreaks, and data leaks. | `$0/mo` (Community) | `10,000 requests/mo, 8,000 tokens/prompt` |
-| **[Protect AI](https://protectai.com)** | End-to-end AI security platform providing model scanning, runtime threat detection, and vulnerability management across agentic pipelines. | `~$500/mo` (Enterprise PoC) | `Custom PoC / demo only (no public free tier)` |
-| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and governance platform offering customizable inference-level guardrails, adversarial red-teaming, and compliance monitoring. | `~$500/mo` (Enterprise PoC) | `Custom PoC / demo only (no public free tier)` |
-| **[Arthur Shield](https://arthur.ai)** | Real-time firewall and observability layer for generative AI that detects hallucinations, PII leakage, and prompt attacks. | `$60/mo` (Premium) | `Up to 4 use cases, 2 projects, 7-day retention` |
-| **[HiddenLayer](https://hiddenlayer.com)** | Machine learning detection and response (MLDR) platform securing AI models and autonomous agents against adversarial manipulation. | `~$500/mo` (Enterprise est.) | `Custom PoC / demo only (no public free tier)` |
-| **[Aporia](https://aporia.com)** | Real-time AI guardrails and observability suite enabling teams to enforce custom safety, hallucination, and data privacy policies. | `$99/mo` (Starter) | `14-day free trial (Starter features)` |
-| **[Patronus AI](https://patronus.ai)** | Automated AI evaluation and real-time guardrail platform built to detect hallucinations, policy violations, and unsafe agent trajectories. | `~$20/mo` (Pay-as-you-go) | `$10 free API credit for test evaluations` |
+| Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[JFrog Agent Guard](https://jfrog.com/ai-security/)** | Enterprise AI supply chain and runtime governance solution enforcing approved MCP servers, agent skills, and plugins across coding agents. | `$50/mo` (Pro) | `2 GB storage, 10 GB transfer/mo` | `~$4.2B market cap / ~$430M+ ARR` |
+| **[Protect AI](https://protectai.com)** | End-to-end AI security platform providing model scanning, runtime threat detection, and vulnerability management across agentic pipelines. | `~$500/mo` (Enterprise PoC) | `Custom PoC / demo only (no public free tier)` | `~$700M acquisition (Palo Alto Networks)` |
+| **[HiddenLayer](https://hiddenlayer.com)** | Machine learning detection and response (MLDR) platform securing AI models and autonomous agents against adversarial manipulation. | `~$500/mo` (Enterprise est.) | `Custom PoC / demo only (no public free tier)` | `~$200M+ est. valuation ($50M+ raised)` |
+| **[Arthur Shield](https://arthur.ai)** | Real-time firewall and observability layer for generative AI that detects hallucinations, PII leakage, and prompt attacks. | `$60/mo` (Premium) | `Up to 4 use cases, 2 projects, 7-day retention` | `~$200M est. valuation ($60M raised)` |
+| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and governance platform offering customizable inference-level guardrails, adversarial red-teaming, and compliance monitoring. | `~$500/mo` (Enterprise PoC) | `Custom PoC / demo only (no public free tier)` | `~$180M acquisition (F5)` |
+| **[Lakera Guard](https://lakera.ai)** | Real-time AI security firewall protecting LLM applications and autonomous agents against prompt injections, jailbreaks, and data leaks. | `$0/mo` (Community) | `10,000 requests/mo, 8,000 tokens/prompt` | `~$100M+ est. valuation ($30M raised)` |
+| **[Patronus AI](https://patronus.ai)** | Automated AI evaluation and real-time guardrail platform built to detect hallucinations, policy violations, and unsafe agent trajectories. | `~$20/mo` (Pay-as-you-go) | `$10 free API credit for test evaluations` | `~$100M est. valuation ($40M raised)` |
+| **[Aporia](https://aporia.com)** | Real-time AI guardrails and observability suite enabling teams to enforce custom safety, hallucination, and data privacy policies. | `$99/mo` (Starter) | `14-day free trial (Starter features)` | `~$80M+ est. valuation (acquired by Coralogix)` |
 
 
 
