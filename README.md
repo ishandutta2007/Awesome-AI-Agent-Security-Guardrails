@@ -63,112 +63,61 @@ The global AI security and guardrails market is estimated at **$1.5B–$2.5B+ in
 
 ## Open-Source GitHub Projects
 
-
-
-- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)**  
-
-  Programmable toolkit for adding topical, safety, and security rails to conversational and tool-using LLM agents via Colang policies.
-
-
-
-- **[Guardrails AI](https://github.com)**  
-
-  Open-source Python framework for validating LLM inputs and outputs using composable validators from the Guardrails Hub to prevent structured errors and unsafe content.
-
-
-
-- **[OpenGuardrails](https://github.com/openguardrails/openguardrails)**  
-
-  Self-hosted Rust AI gateway and guardrail platform that enforces unified policies across prompts, tool calls, MCP servers, and experimental agent sandboxes.
-
-
-
-- **[OpenAI Guardrails Python](https://github.com/openai/openai-guardrails-python)**  
-
-  Official open-source library wrapping OpenAI clients and the Agents SDK with configurable input/output safety tripwires and compliance checks.
-
-
-
-- **[HOL Guard](https://github.com)**  
-
-  Open-source runtime antivirus and firewall for AI agents that blocks risky tool calls, secret access, prompt injections, and malicious MCP servers or skills.
-
-
-
-- **[Solongate Agent Security](https://github.com)**  
-
-  Local-first Go security gateway for AI coding agents that enforces tool-call policies, detects secrets, and logs on-device audit trails.
-
-
-
-- **[SECBLOK Belay](https://github.com)**  
-
-  Lightweight Rust security layer for coding agents and MCP servers that intercepts dangerous shell commands, secret leaks, and prompt injections under 100ms.
-
-
-
-- **[LLM Guard (Protect AI)](https://github.com)**  
-
-  Comprehensive open-source security toolkit offering modular scanners for prompt injection, PII anonymization, toxicity, and secrets detection.
-
-
-
-- **[LlamaFirewall (Meta)](https://github.com)**  
-
-  Open-source security framework featuring Prompt Guard classifiers and alignment checks to mitigate prompt injection and insecure code generation in agents.
-
-
-
-- **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)**  
-
+- **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** [![GitHub stars](https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=social&color=white)](https://github.com/opensandbox-group/OpenSandbox/stargazers)  
   Extensible, Kubernetes-ready sandbox runtime and MCP server for isolating AI agent code execution, file operations, and shell commands.
 
+- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=social&color=white)](https://github.com/NVIDIA-NeMo/Guardrails/stargazers)  
+  Programmable toolkit for adding topical, safety, and security rails to conversational and tool-using LLM agents via Colang policies.
 
+- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+  Open-source Python framework for validating LLM inputs and outputs using composable validators from the Guardrails Hub to prevent structured errors and unsafe content.
 
-- **[AIO Sandbox](https://github.com/agent-infra/sandbox)**  
-
+- **[AIO Sandbox](https://github.com/agent-infra/sandbox)** [![GitHub stars](https://img.shields.io/github/stars/agent-infra/sandbox?style=social&color=white)](https://github.com/agent-infra/sandbox/stargazers)  
   All-in-one Docker sandbox environment combining isolated browser, shell, file system, MCP, and VS Code server execution for autonomous agents.
 
+- **[LlamaFirewall (Meta PurpleLlama)](https://github.com/meta-llama/PurpleLlama)** [![GitHub stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
+  Open-source security framework featuring Prompt Guard classifiers and alignment checks to mitigate prompt injection and insecure code generation in agents.
 
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+  Comprehensive open-source security toolkit offering modular scanners for prompt injection, PII anonymization, toxicity, and secrets detection.
 
-- **[GLAIPNIR AI Agents Sandbox](https://github.com/val4oss/ai-agents-sandbox)**  
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+  Open-source testing and red-teaming framework for LLM agents, detecting hallucinations, prompt injections, and data leakage before production.
 
-  Hardened isolation environment pairing rootless Podman with libkrun microVMs to safely run AI coding agents locally.
+- **[OpenGuardrails](https://github.com/openguardrails/openguardrails)** [![GitHub stars](https://img.shields.io/github/stars/openguardrails/openguardrails?style=social&color=white)](https://github.com/openguardrails/openguardrails/stargazers)  
+  Self-hosted Rust AI gateway and guardrail platform that enforces unified policies across prompts, tool calls, MCP servers, and experimental agent sandboxes.
 
+- **[OpenAI Guardrails Python](https://github.com/openai/openai-guardrails-python)** [![GitHub stars](https://img.shields.io/github/stars/openai/openai-guardrails-python?style=social&color=white)](https://github.com/openai/openai-guardrails-python/stargazers)  
+  Official open-source library wrapping OpenAI clients and the Agents SDK with configurable input/output safety tripwires and compliance checks.
 
-
-- **[tinyLabs mvm](https://github.com)**  
-
-  Rust-based microVM manager enabling one-command isolated execution sessions for untrusted AI agent code and MCP tools.
-
-
-
-- **[PROMPTPurify](https://github.com/securelayer7/PROMPTPurify)**  
-
+- **[PROMPTPurify](https://github.com/securelayer7/PROMPTPurify)** [![GitHub stars](https://img.shields.io/github/stars/securelayer7/PROMPTPurify?style=social&color=white)](https://github.com/securelayer7/PROMPTPurify/stargazers)  
   Compact ONNX-based prompt-injection firewall running CPU-only inference in single-digit milliseconds with zero external API dependencies.
 
-
+- **[GLAIPNIR AI Agents Sandbox](https://github.com/val4oss/ai-agents-sandbox)** [![GitHub stars](https://img.shields.io/github/stars/val4oss/ai-agents-sandbox?style=social&color=white)](https://github.com/val4oss/ai-agents-sandbox/stargazers)  
+  Hardened isolation environment pairing rootless Podman with libkrun microVMs to safely run AI coding agents locally.
 
 - **[Agent Guard Secret Guardrails](https://github.com/marketplace/actions/agent-guard-secret-guardrails)**  
-
   Local-first guardrail for coding agents and CI workflows that blocks `.env` reads, masks credentials in tool outputs, and scans mutations via gitleaks.
 
+- **[HOL Guard](https://github.com)**  
+  Open-source runtime antivirus and firewall for AI agents that blocks risky tool calls, secret access, prompt injections, and malicious MCP servers or skills.
 
+- **[Solongate Agent Security](https://github.com)**  
+  Local-first Go security gateway for AI coding agents that enforces tool-call policies, detects secrets, and logs on-device audit trails.
+
+- **[SECBLOK Belay](https://github.com)**  
+  Lightweight Rust security layer for coding agents and MCP servers that intercepts dangerous shell commands, secret leaks, and prompt injections under 100ms.
+
+- **[tinyLabs mvm](https://github.com)**  
+  Rust-based microVM manager enabling one-command isolated execution sessions for untrusted AI agent code and MCP tools.
 
 - **[SupraWall Plugins](https://github.com)**  
-
   Deterministic zero-trust security plugins providing prompt injection defense and PII scrubbing across MCP, LangChain, CrewAI, and AutoGen.
 
-
-
 - **[Agentmetry](https://github.com)**  
-
   Open-source tool-boundary detection and blocking engine for coding agents with MITRE-mapped telemetry and SIEM audit logging.
 
-
-
 - **[Repo Forensics](https://github.com)**  
-
   Offline static security scanner designed to audit AI agent repositories, skills, plugins, and MCP servers before installation.
 
 
