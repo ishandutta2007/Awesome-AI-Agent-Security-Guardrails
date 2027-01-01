@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI security and guardrails market is estimated at **$1.5B–$2.5B+ in 2026–2027** and is expanding rapidly alongside enterprise adoption of autonomous agents and MCP workflows. The sector is **moderately fragmented**, with a wave of specialized startups (Lakera, HiddenLayer, Arthur, Patronus AI) competing alongside major cybersecurity incumbents (Palo Alto Networks, F5, JFrog) that are actively consolidating the space through acquisitions.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
