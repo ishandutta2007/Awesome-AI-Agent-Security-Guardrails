@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome AI Agent Security & Guardrails Banner" width="100%" />
+</p>
+
 # Awesome AI Agent Security & Guardrails
 
 ## Top AI Agent Security, LLM Guardrails & Sandboxing Ecosystem

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome AI Agent Security &amp; Guardrails Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#09111E"/>
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated background orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orbCyan)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orbEmerald)">
+    <animate attributeName="cx" values="980;920;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle animated radar/shield pulse on right -->
+  <g transform="translate(1030, 160)" opacity="0.35">
+    <circle cx="0" cy="0" r="55" fill="none" stroke="#22D3EE" stroke-width="1.5">
+      <animate attributeName="r" values="40;85;40" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.1;0.6" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#10B981" stroke-width="1.5" stroke-dasharray="6 4">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0 -24 L20 -14 V4 C20 16 11 26 0 30 C-11 26 -20 16 -20 4 V-14 Z" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  </g>
+
+  <!-- Foreground Text (highest paint order, never obscured) -->
+  <g>
+    <text x="64" y="128" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+      Awesome AI Agent Security &amp; Guardrails
+    </text>
+    <text x="64" y="170" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#94A3B8">
+      Curated SaaS Platforms &amp; Open-Source Projects for Safe Autonomous Agents
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 206)">
+      <rect x="0" y="0" width="172" height="32" rx="16" fill="#0F172A" stroke="#06B6D4" stroke-width="1.2"/>
+      <text x="86" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#67E8F9">Runtime Protection</text>
+
+      <rect x="186" y="0" width="196" height="32" rx="16" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+      <text x="284" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#6EE7B7">Prompt Injection Defense</text>
+
+      <rect x="396" y="0" width="164" height="32" rx="16" fill="#0F172A" stroke="#6366F1" stroke-width="1.2"/>
+      <text x="478" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#A5B4FC">MCP Governance</text>
+
+      <rect x="574" y="0" width="168" height="32" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+      <text x="658" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#7DD3FC">MicroVM Sandboxing</text>
+    </g>
+  </g>
+</svg>
