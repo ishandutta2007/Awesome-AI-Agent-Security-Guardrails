@@ -1,2 +1,134 @@
 # Awesome-AI-Agent-Security-Guardrails
 
+# Top AI Agent Security & Guardrails Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on AI Agent Runtime Protection, Prompt Injection Defense, Tool-Call Governance & Sandboxing*  
+**Last updated: January 2027**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Agent Security & Guardrails**. These tools protect autonomous agents, coding assistants, MCP servers, and LLM pipelines from prompt injections, jailbreaks, secret leaks, unauthorized tool executions, and supply-chain vulnerabilities.
+
+**Examples** include JFrog Agent Guard, Lakera Guard, Protect AI, NVIDIA NeMo Guardrails, Guardrails AI, CalypsoAI, Arthur Shield, HiddenLayer, Aporia, and Patronus AI (the category leaders). 
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, local-first tool-call firewalls, programmable policy enforcement, and microVM agent sandboxing — ideal for security engineers, AI architects, and developers building safe agentic workflows.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[JFrog Agent Guard](https://jfrog.com/ai-security/)**  
+  Enterprise AI supply chain and runtime governance solution that enforces approved MCP servers, agent skills, and plugins across coding agents like Cursor and Claude Code.
+
+- **[Lakera Guard](https://lakera.ai)**  
+  Real-time AI security firewall protecting LLM applications and autonomous agents against prompt injections, jailbreaks, and sensitive data leaks with sub-millisecond latency.
+
+- **[Protect AI](https://protectai.com)**  
+  End-to-end AI security platform providing model scanning, runtime threat detection, and vulnerability management across agentic pipelines.
+
+- **[CalypsoAI](https://calypsoai.com)**  
+  Enterprise AI security and governance platform offering customizable inference-level guardrails, adversarial red-teaming, and compliance monitoring.
+
+- **[Arthur Shield](https://arthur.ai)**  
+  Real-time firewall and observability layer for generative AI that detects hallucinations, PII leakage, and prompt attacks before responses reach users.
+
+- **[HiddenLayer](https://hiddenlayer.com)**  
+  Machine learning detection and response (MLDR) platform securing AI models and autonomous agents against adversarial manipulation and extraction attacks.
+
+- **[Aporia](https://aporia.com)**  
+  Real-time AI guardrails and observability suite enabling teams to enforce custom safety, hallucination, and data privacy policies across production LLMs.
+
+- **[Patronus AI](https://patronus.ai)**  
+  Automated AI evaluation and real-time guardrail platform built to detect hallucinations, policy violations, and unsafe agent trajectories.
+
+
+## Open-Source GitHub Projects
+
+- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)**  
+  Programmable toolkit for adding topical, safety, and security rails to conversational and tool-using LLM agents via Colang policies.
+
+- **[Guardrails AI](https://github.com)**  
+  Open-source Python framework for validating LLM inputs and outputs using composable validators from the Guardrails Hub to prevent structured errors and unsafe content.
+
+- **[OpenGuardrails](https://github.com/openguardrails/openguardrails)**  
+  Self-hosted Rust AI gateway and guardrail platform that enforces unified policies across prompts, tool calls, MCP servers, and experimental agent sandboxes.
+
+- **[OpenAI Guardrails Python](https://github.com/openai/openai-guardrails-python)**  
+  Official open-source library wrapping OpenAI clients and the Agents SDK with configurable input/output safety tripwires and compliance checks.
+
+- **[HOL Guard](https://github.com)**  
+  Open-source runtime antivirus and firewall for AI agents that blocks risky tool calls, secret access, prompt injections, and malicious MCP servers or skills.
+
+- **[Solongate Agent Security](https://github.com)**  
+  Local-first Go security gateway for AI coding agents that enforces tool-call policies, detects secrets, and logs on-device audit trails.
+
+- **[SECBLOK Belay](https://github.com)**  
+  Lightweight Rust security layer for coding agents and MCP servers that intercepts dangerous shell commands, secret leaks, and prompt injections under 100ms.
+
+- **[LLM Guard (Protect AI)](https://github.com)**  
+  Comprehensive open-source security toolkit offering modular scanners for prompt injection, PII anonymization, toxicity, and secrets detection.
+
+- **[LlamaFirewall (Meta)](https://github.com)**  
+  Open-source security framework featuring Prompt Guard classifiers and alignment checks to mitigate prompt injection and insecure code generation in agents.
+
+- **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)**  
+  Extensible, Kubernetes-ready sandbox runtime and MCP server for isolating AI agent code execution, file operations, and shell commands.
+
+- **[AIO Sandbox](https://github.com/agent-infra/sandbox)**  
+  All-in-one Docker sandbox environment combining isolated browser, shell, file system, MCP, and VS Code server execution for autonomous agents.
+
+- **[GLAIPNIR AI Agents Sandbox](https://github.com/val4oss/ai-agents-sandbox)**  
+  Hardened isolation environment pairing rootless Podman with libkrun microVMs to safely run AI coding agents locally.
+
+- **[tinyLabs mvm](https://github.com)**  
+  Rust-based microVM manager enabling one-command isolated execution sessions for untrusted AI agent code and MCP tools.
+
+- **[PROMPTPurify](https://github.com/securelayer7/PROMPTPurify)**  
+  Compact ONNX-based prompt-injection firewall running CPU-only inference in single-digit milliseconds with zero external API dependencies.
+
+- **[Agent Guard Secret Guardrails](https://github.com/marketplace/actions/agent-guard-secret-guardrails)**  
+  Local-first guardrail for coding agents and CI workflows that blocks `.env` reads, masks credentials in tool outputs, and scans mutations via gitleaks.
+
+- **[SupraWall Plugins](https://github.com)**  
+  Deterministic zero-trust security plugins providing prompt injection defense and PII scrubbing across MCP, LangChain, CrewAI, and AutoGen.
+
+- **[Agentmetry](https://github.com)**  
+  Open-source tool-boundary detection and blocking engine for coding agents with MITRE-mapped telemetry and SIEM audit logging.
+
+- **[Repo Forensics](https://github.com)**  
+  Offline static security scanner designed to audit AI agent repositories, skills, plugins, and MCP servers before installation.
+
+### Additional Strong Open-Source Options
+
+- **[Occludra Gateway](https://github.com)** for OpenAI-compatible self-hosted PII redaction and prompt-injection blocking.
+- **[OryaSecurity](https://github.com)** for inline reverse-proxy LLM scanning and SecOps reporting.
+- **[Montweel Agent Gateway SDK](https://github.com)** for fail-closed MCP proxying with Slack/Telegram human-in-the-loop approvals.
+- **[DROS VajraClaw](https://github.com)** for microkernel-inspired multi-agent runtime governance and Docker enforcement.
+- **[Wardbreaker](https://github.com)** for local zero-dependency adversarial fuzzing of open-weight LLM guardrails.
+
+**Frameworks for building custom systems**: Combine **OpenGuardrails** or **NVIDIA NeMo Guardrails** with **LLM Guard**, **OpenSandbox** (or **libkrun microVMs**), and **Agentmetry** for defense-in-depth agentic security.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- AI agent guardrails reduce risk but cannot guarantee 100% immunity against novel adversarial attacks or zero-day prompt injections.
+- Self-hosted open-source solutions require proper network isolation, least-privilege IAM, and continuous monitoring.
+
+---
+
+**Made for security engineers, AI architects, DevSecOps teams, and open-source builders.**  
+Let's make autonomous AI agents safer, more transparent, and verifiable.
