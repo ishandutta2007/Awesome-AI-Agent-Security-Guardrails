@@ -1,18 +1,12 @@
-# Awesome-AI-Agent-Security-Guardrails
+# Awesome AI Agent Security & Guardrails
 
-## Top AI Agent Security & Guardrails Ecosystem
+## Top AI Agent Security, LLM Guardrails & Sandboxing Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Agent Runtime Protection, Prompt Injection Defense, Tool-Call Governance & Sandboxing*  
-
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on AI Agent Runtime Protection, Prompt Injection Defense, MCP Server Security, Tool-Call Governance & MicroVM Sandboxing*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Agent Security & Guardrails**. These tools protect autonomous agents, coding assistants, MCP servers, and LLM pipelines from prompt injections, jailbreaks, secret leaks, unauthorized tool executions, and supply-chain vulnerabilities.
+This repository is a comprehensive directory of **enterprise SaaS platforms** and **open-source projects** for **AI Agent Security & LLM Guardrails**. These tools protect autonomous AI agents, coding assistants (Cursor, Claude Code), MCP servers, and production LLM pipelines from prompt injections, jailbreaks, PII/secret leaks, unauthorized tool executions, and supply-chain vulnerabilities.
 
 
 
