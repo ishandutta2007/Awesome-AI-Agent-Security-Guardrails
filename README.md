@@ -183,3 +183,14 @@ Star the repo if you find it useful!
 **Made for security engineers, AI architects, DevSecOps teams, and open-source builders.**  
 
 Let's make autonomous AI agents safer, more transparent, and verifiable.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Agent-Security-Guardrails&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Agent-Security-Guardrails&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring and contributing to **Awesome AI Agent Security & Guardrails**!  
+If you find this resource helpful, please **star ⭐, fork 🍴, and share** this repository with your team and community.
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
